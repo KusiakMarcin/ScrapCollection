@@ -1,0 +1,15 @@
+{
+  "StooqPL":
+    ["https://stooq.pl/t/?i=513&v=1",
+    "https://stooq.pl/t/?i=513&v=1&l=2",
+    "https://stooq.pl/t/?i=513&v=1&l=3",
+    "https://stooq.pl/t/?i=513&v=1&l=4",
+    "https://stooq.pl/t/?i=513&v=1&l=5"
+    ],
+  "GPW":
+    { "Gpw-Root": "https://www.gpw.pl/",
+      "Gpw-Stocks":"https://www.gpw.pl/akcje",
+      "Gpw-Table":
+            "https://www.gpw.pl/ajaxindex.php?action=GPWQuotations&start=showTable&tab=all&lang=PL&type=&full=1&format=html&download_xls=1"
+    }
+}
